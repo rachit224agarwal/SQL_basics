@@ -18,6 +18,8 @@ INSERT INTO student VALUES (2,"Ram",22);
 
 SELECT * FROM student;
 
+//hello 
+
 CREATE DATABASE IF NOT EXISTS XYZ;
 USE XYZ;
 Create Table employee (
